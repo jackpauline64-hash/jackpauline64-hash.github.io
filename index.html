@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math Magic — Learn Mathematics the Fun Way</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <div class="floating-symbols" aria-hidden="true">
+    <span class="sym s1">∑</span><span class="sym s2">∫</span><span class="sym s3">π</span>
+    <span class="sym s4">√</span><span class="sym s5">∞</span><span class="sym s6">∂</span>
+    <span class="sym s7">Δ</span><span class="sym s8">θ</span><span class="sym s9">Ω</span>
+    <span class="sym s10">∇</span><span class="sym s11">∏</span><span class="sym s12">λ</span>
+    <span class="sym s13">σ</span><span class="sym s14">μ</span><span class="sym s15">φ</span>
+  </div>
+
+  <nav class="main-nav">
+    <a href="#hero" class="logo">Math<span class="logo-symbol">∞</span>Magic</a>
+    <div class="nav-links">
+      <a href="#numbers">Numbers</a>
+      <a href="#algebra">Algebra</a>
+      <a href="#geometry">Geometry</a>
+      <a href="#calculus">Calculus</a>
+      <a href="#fun">Fun Facts</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main>
+    <section id="hero" class="hero">
+      <h1 class="hero-title">
+        <span class="line">Where</span>
+        <span class="line gradient-text">Numbers</span>
+        <span class="line">Come Alive</span>
+      </h1>
+      <p class="hero-sub">Explore algebra, geometry, calculus & more with interactive lessons and mind-bending visuals.</p>
+      <a href="#numbers" class="cta-button">
+        <span>Start Learning</span>
+        <span class="cta-symbol">→</span>
+      </a>
+      <div class="hero-formula" aria-hidden="true">e<sup>iπ</sup> + 1 = 0</div>
+    </section>
+
+    <section id="numbers" class="section numbers-section">
+      <h2 class="section-title"><span class="title-icon">ℕ ℤ ℚ ℝ</span> Numbers & Sets</h2>
+      <div class="cards">
+        <article class="card" data-tilt>
+          <div class="card-glow"></div>
+          <span class="card-symbol">ℕ</span>
+          <h3>Natural Numbers</h3>
+          <p>1, 2, 3, … — counting numbers. The building blocks of arithmetic.</p>
+        </article>
+        <article class="card" data-tilt>
+          <div class="card-glow"></div>
+          <span class="card-symbol">ℤ</span>
+          <h3>Integers</h3>
+          <p>…, -2, -1, 0, 1, 2, … — whole numbers and their negatives.</p>
+        </article>
+        <article class="card" data-tilt>
+          <div class="card-glow"></div>
+          <span class="card-symbol">ℚ</span>
+          <h3>Rationals</h3>
+          <p>Fractions: any number you can write as <em>a/b</em> where <em>b ≠ 0</em>.</p>
+        </article>
+        <article class="card" data-tilt>
+          <div class="card-glow"></div>
+          <span class="card-symbol">ℝ</span>
+          <h3>Real Numbers</h3>
+          <p>The full number line: rationals and irrationals like π and √2.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="algebra" class="section algebra-section">
+      <h2 class="section-title"><span class="title-icon">x² + y²</span> Algebra</h2>
+      <div class="content-grid">
+        <div class="formula-box">
+          <code>(a + b)² = a² + 2ab + b²</code>
+          <p>Square of a sum</p>
+        </div>
+        <div class="formula-box">
+          <code>ax² + bx + c = 0 → x = (-b ± √(b²-4ac)) / 2a</code>
+          <p>Quadratic formula</p>
+        </div>
+        <div class="formula-box">
+          <code>aⁿ · aᵐ = aⁿ⁺ᵐ</code>
+          <p>Laws of exponents</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="geometry" class="section geometry-section">
+      <h2 class="section-title"><span class="title-icon">△ ○ □</span> Geometry</h2>
+      <div class="geo-cards">
+        <article class="geo-card">
+          <div class="shape-circle"></div>
+          <h3>Circle</h3>
+          <p>A = πr² &nbsp;&nbsp; C = 2πr</p>
+        </article>
+        <article class="geo-card">
+          <div class="shape-triangle"></div>
+          <h3>Triangle</h3>
+          <p>A = ½ × base × height</p>
+        </article>
+        <article class="geo-card">
+          <div class="shape-square"></div>
+          <h3>Square</h3>
+          <p>A = s² &nbsp;&nbsp; P = 4s</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="calculus" class="section calculus-section">
+      <h2 class="section-title"><span class="title-icon">∫ ∂/∂x</span> Calculus</h2>
+      <p class="section-intro">Rates of change and areas under curves.</p>
+      <div class="calculus-visual">
+        <div class="integral-symbol">∫</div>
+        <div class="derivative-text">d/dx [xⁿ] = n·xⁿ⁻¹</div>
+        <div class="integral-text">∫ xⁿ dx = xⁿ⁺¹/(n+1) + C</div>
+      </div>
+    </section>
+
+    <section id="fun" class="section fun-section">
+      <h2 class="section-title">Did You Know?</h2>
+      <div class="fun-grid">
+        <div class="fun-card">
+          <span class="fun-emoji">π</span>
+          <p>Pi has been computed to over 100 trillion digits. It never repeats!</p>
+        </div>
+        <div class="fun-card">
+          <span class="fun-emoji">∞</span>
+          <p>There are different "sizes" of infinity. Some infinities are bigger than others.</p>
+        </div>
+        <div class="fun-card">
+          <span class="fun-emoji">e</span>
+          <p>e ≈ 2.718… appears everywhere: compound interest, growth, and calculus.</p>
+        </div>
+        <div class="fun-card">
+          <span class="fun-emoji">φ</span>
+          <p>The golden ratio φ ≈ 1.618 shows up in art, nature, and the Fibonacci sequence.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with <span class="heart">♥</span> and a lot of ∑</p>
+    <p class="footer-formula">∀x : Math is beautiful</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
